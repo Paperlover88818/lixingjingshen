@@ -137,66 +137,74 @@
       "sections": [
         {
           "title": "3.1 圆锥曲线的方程",
-          "file": "chapter-03/section-01.json"
+          "file": "chapter-03-section-01.json"
         },
         {
           "title": "3.1.1 焦点、准线和离心率",
-          "file": "chapter-03/section-02.json"
+          "file": "chapter-03-section-02.json"
         },
         {
           "title": "3.1.2 圆锥曲线的分类",
-          "file": "chapter-03/section-03.json"
+          "file": "chapter-03-section-03.json"
         },
         {
           "title": "3.1.3 圆锥曲线的参数方程",
-          "file": "chapter-03/section-04.json"
+          "file": "chapter-03-section-04.json"
         },
         {
           "title": "3.2 二次曲线的分类",
-          "file": "chapter-03/section-05.json"
+          "file": "chapter-03-section-05.json"
         },
         {
           "title": "3.2.1 坐标变换",
-          "file": "chapter-03/section-06.json"
+          "file": "chapter-03-section-06.json"
         },
         {
           "title": "3.2.2 特征值",
-          "file": "chapter-03/section-07.json"
+          "file": "chapter-03-section-07.json"
         },
         {
           "title": "3.2.3 二次曲线方程的化简",
-          "file": "chapter-03/section-08.json"
+          "file": "chapter-03-section-08.json"
         },
         {
           "title": "3.2.4 不变量与半不变量",
-          "file": "chapter-03/section-09.json"
+          "file": "chapter-03-section-09.json"
         },
         {
           "title": "3.3 旋转曲面、柱面和锥面",
-          "file": "chapter-03/section-10.json"
+          "file": "chapter-03-section-10.json"
         },
         {
           "title": "3.3.1 球面和旋转曲面",
-          "file": "chapter-03/section-11.json"
+          "file": "chapter-03-section-11.json"
         },
         {
           "title": "3.3.2 圆柱面和柱面",
-          "file": "chapter-03/section-12.json"
+          "file": "chapter-03-section-12.json"
         },
         {
           "title": "3.3.3 圆锥面和锥面",
-          "file": "chapter-03/section-13.json"
+          "file": "chapter-03-section-13.json"
+        },
+        {
+          "title": "3.4 二次曲面的分类",
+          "file": "chapter-03-section-14.json"
         },
         {
           "title": "3.4.1 二次曲面方程的化简",
-          "file": "chapter-03/section-15.json"
+          "file": "chapter-03-section-15.json"
         },
         {
           "title": "3.4.2 双曲抛物面",
-          "file": "chapter-03/section-16.json"
+          "file": "chapter-03-section-16.json"
+        },
+        {
+          "title": "3.4.3 直纹面",
+          "file": "chapter-03-section-17.json"
         }
       ],
-      "summary": "chapter-03/summary.json"
+      "summary": "chapter-03-summary.json"
     }
   ],
   "generated_by": "DeepSeek",

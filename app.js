@@ -6,8 +6,10 @@ function exerciseHtml(q,n=''){return `<details class="exercise"><summary>${n?`${
 function sectionCode(name){const m=String(name||'').match(/^\d+(?:\.\d+)+/);return m?m[0]:''}
 async function fetchJson(path){
   const basename=path.includes('/')?path.split('/').pop():path;
-  const candidates=[`./${basename}`,`./data/${path}`,`../data/${path}`];
-  if(path.includes('/')) candidates.push(`./${path}`);
+  // Prefer the manifest's complete path. The basename fallback is retained
+  // for the flattened GitHub Pages deployment, but must come last: otherwise
+  // chapter-03/section-01.json can accidentally load chapter-02/section-01.json.
+  const candidates=[`./${path}`,`./data/${path}`,`../data/${path}`,`./${basename}`];
   for(const url of [...new Set(candidates)]){
     try{const r=await fetch(url);if(r.ok)return await r.json()}catch{}
   }
