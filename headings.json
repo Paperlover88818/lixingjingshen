@@ -1,0 +1,350 @@
+[
+  {
+    "page": 34,
+    "level": "chapter",
+    "number": "第二章",
+    "title": "向量代数，平面和直线的方程"
+  },
+  {
+    "page": 34,
+    "level": "section",
+    "number": "2.1",
+    "title": "长度和角度"
+  },
+  {
+    "page": 36,
+    "level": "section",
+    "number": "2.1.1",
+    "title": "Dedekind 分割与实数公理系统"
+  },
+  {
+    "page": 40,
+    "level": "section",
+    "number": "2.1.2",
+    "title": "Hilbert 的《几何基础》"
+  },
+  {
+    "page": 48,
+    "level": "section",
+    "number": "2.1.3",
+    "title": "活动线段及其长度"
+  },
+  {
+    "page": 54,
+    "level": "section",
+    "number": "2.1.4",
+    "title": "活动角及其角度"
+  },
+  {
+    "page": 58,
+    "level": "section",
+    "number": "2.1.5",
+    "title": "面积和体积"
+  },
+  {
+    "page": 60,
+    "level": "section",
+    "number": "2.2",
+    "title": "向量"
+  },
+  {
+    "page": 60,
+    "level": "section",
+    "number": "2.2.1",
+    "title": "有向线段，直线坐标系"
+  },
+  {
+    "page": 62,
+    "level": "section",
+    "number": "2.2.2",
+    "title": "固定向量和（活动）向量"
+  },
+  {
+    "page": 64,
+    "level": "chapter",
+    "number": "第二章",
+    "title": "向量代数，平面和直线的方程"
+  },
+  {
+    "page": 64,
+    "level": "section",
+    "number": "2.2.3",
+    "title": "向量的加法和数乘"
+  },
+  {
+    "page": 67,
+    "level": "section",
+    "number": "2.2.4",
+    "title": "基、仿射坐标系"
+  },
+  {
+    "page": 69,
+    "level": "section",
+    "number": "2.2.5",
+    "title": "重心坐标"
+  },
+  {
+    "page": 74,
+    "level": "section",
+    "number": "2.3",
+    "title": "内积"
+  },
+  {
+    "page": 74,
+    "level": "section",
+    "number": "2.3.1",
+    "title": "向量的长度和夹角"
+  },
+  {
+    "page": 77,
+    "level": "section",
+    "number": "2.3.2",
+    "title": "向量的内积"
+  },
+  {
+    "page": 79,
+    "level": "section",
+    "number": "2.3.3",
+    "title": "Gram 行列式"
+  },
+  {
+    "page": 82,
+    "level": "section",
+    "number": "2.4",
+    "title": "外积和混合积"
+  },
+  {
+    "page": 82,
+    "level": "section",
+    "number": "2.4.1",
+    "title": "有向角度、有向面积"
+  },
+  {
+    "page": 88,
+    "level": "section",
+    "number": "2.4.2",
+    "title": "右手系、外积"
+  },
+  {
+    "page": 92,
+    "level": "section",
+    "number": "2.4.3",
+    "title": "有向体积、混合积"
+  },
+  {
+    "page": 94,
+    "level": "chapter",
+    "number": "第二章",
+    "title": "向量代数，平面和直线的方程"
+  },
+  {
+    "page": 94,
+    "level": "section",
+    "number": "2.4",
+    "title": "外积和混合积"
+  },
+  {
+    "page": 94,
+    "level": "section",
+    "number": "2.4.4",
+    "title": "双重外积公式"
+  },
+  {
+    "page": 96,
+    "level": "section",
+    "number": "2.4.5",
+    "title": "外积和混合积的应用"
+  },
+  {
+    "page": 102,
+    "level": "section",
+    "number": "2.5",
+    "title": "平面的方程"
+  },
+  {
+    "page": 102,
+    "level": "section",
+    "number": "2.5.1",
+    "title": "平面的参数方程和普通方程"
+  },
+  {
+    "page": 104,
+    "level": "section",
+    "number": "2.5.2",
+    "title": "点和平面的相对位置"
+  },
+  {
+    "page": 105,
+    "level": "section",
+    "number": "2.5.3",
+    "title": "平面和平面之间的位置关系"
+  },
+  {
+    "page": 110,
+    "level": "section",
+    "number": "2.6",
+    "title": "直线的方程"
+  },
+  {
+    "page": 110,
+    "level": "section",
+    "number": "2.6.1",
+    "title": "直线的参数方程和普通方程"
+  },
+  {
+    "page": 113,
+    "level": "section",
+    "number": "2.6.2",
+    "title": "点和直线的相对位置"
+  },
+  {
+    "page": 113,
+    "level": "section",
+    "number": "2.6.3",
+    "title": "直线和平面的位置关系"
+  },
+  {
+    "page": 115,
+    "level": "section",
+    "number": "2.6.4",
+    "title": "直线和直线的位置关系"
+  },
+  {
+    "page": 121,
+    "level": "chapter",
+    "number": "第三章",
+    "title": "二次曲线和二次曲面"
+  },
+  {
+    "page": 122,
+    "level": "section",
+    "number": "3.1",
+    "title": "圆锥曲线的方程"
+  },
+  {
+    "page": 122,
+    "level": "section",
+    "number": "3.1.1",
+    "title": "焦点、准线和离心率"
+  },
+  {
+    "page": 123,
+    "level": "section",
+    "number": "3.1.2",
+    "title": "圆锥曲线的分类"
+  },
+  {
+    "page": 124,
+    "level": "chapter",
+    "number": "第三章",
+    "title": "二次曲线和二次曲面"
+  },
+  {
+    "page": 125,
+    "level": "section",
+    "number": "3.1.3",
+    "title": "圆锥曲线的参数方程"
+  },
+  {
+    "page": 129,
+    "level": "section",
+    "number": "3.2",
+    "title": "二次曲线的分类"
+  },
+  {
+    "page": 130,
+    "level": "section",
+    "number": "3.2.1",
+    "title": "坐标变换"
+  },
+  {
+    "page": 135,
+    "level": "section",
+    "number": "3.2.2",
+    "title": "特征值"
+  },
+  {
+    "page": 143,
+    "level": "section",
+    "number": "3.2.3",
+    "title": "二次曲线方程的化简"
+  },
+  {
+    "page": 149,
+    "level": "section",
+    "number": "3.2.4",
+    "title": "不变量与半不变量"
+  },
+  {
+    "page": 154,
+    "level": "chapter",
+    "number": "第三章",
+    "title": "二次曲线和二次曲面"
+  },
+  {
+    "page": 155,
+    "level": "section",
+    "number": "3.2",
+    "title": "二次曲线的分类"
+  },
+  {
+    "page": 159,
+    "level": "section",
+    "number": "3.3",
+    "title": "旋转曲面、柱面和锥面"
+  },
+  {
+    "page": 159,
+    "level": "section",
+    "number": "3.3.1",
+    "title": "球面和旋转曲面"
+  },
+  {
+    "page": 168,
+    "level": "section",
+    "number": "3.3.2",
+    "title": "圆柱面和柱面"
+  },
+  {
+    "page": 171,
+    "level": "section",
+    "number": "3.3.3",
+    "title": "圆锥面和锥面"
+  },
+  {
+    "page": 176,
+    "level": "section",
+    "number": "3.4",
+    "title": "二次曲面的分类"
+  },
+  {
+    "page": 176,
+    "level": "section",
+    "number": "3.4.1",
+    "title": "二次曲面方程的化简"
+  },
+  {
+    "page": 181,
+    "level": "section",
+    "number": "3.4.2",
+    "title": "双曲抛物面"
+  },
+  {
+    "page": 183,
+    "level": "section",
+    "number": "3.4.3",
+    "title": "直纹面"
+  },
+  {
+    "page": 184,
+    "level": "chapter",
+    "number": "第三章",
+    "title": "二次曲线和二次曲面"
+  },
+  {
+    "page": 185,
+    "level": "section",
+    "number": "3.4",
+    "title": "二次曲面的分类"
+  }
+]

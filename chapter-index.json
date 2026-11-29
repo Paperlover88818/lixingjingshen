@@ -1,0 +1,260 @@
+{
+  "chapters": [
+    {
+      "number": 2,
+      "title": "向量代数，平面和直线的方程",
+      "start_page": 34,
+      "end_page": 120,
+      "sections": [
+        {
+          "title": "2.1 长度和角度",
+          "start_page": 34,
+          "end_page": 59
+        },
+        {
+          "title": "2.1.1 Dedekind 分割与实数公理系统",
+          "start_page": 36,
+          "end_page": 39
+        },
+        {
+          "title": "2.1.2 Hilbert 的《几何基础》",
+          "start_page": 40,
+          "end_page": 47
+        },
+        {
+          "title": "2.1.3 活动线段及其长度",
+          "start_page": 48,
+          "end_page": 53
+        },
+        {
+          "title": "2.1.4 活动角及其角度",
+          "start_page": 54,
+          "end_page": 57
+        },
+        {
+          "title": "2.1.5 面积和体积",
+          "start_page": 58,
+          "end_page": 59
+        },
+        {
+          "title": "2.2 向量",
+          "start_page": 60,
+          "end_page": 73
+        },
+        {
+          "title": "2.2.1 有向线段，直线坐标系",
+          "start_page": 60,
+          "end_page": 61
+        },
+        {
+          "title": "2.2.2 固定向量和（活动）向量",
+          "start_page": 62,
+          "end_page": 63
+        },
+        {
+          "title": "2.2.3 向量的加法和数乘",
+          "start_page": 64,
+          "end_page": 66
+        },
+        {
+          "title": "2.2.4 基、仿射坐标系",
+          "start_page": 67,
+          "end_page": 68
+        },
+        {
+          "title": "2.2.5 重心坐标",
+          "start_page": 69,
+          "end_page": 73
+        },
+        {
+          "title": "2.3 内积",
+          "start_page": 74,
+          "end_page": 81
+        },
+        {
+          "title": "2.3.1 向量的长度和夹角",
+          "start_page": 74,
+          "end_page": 76
+        },
+        {
+          "title": "2.3.2 向量的内积",
+          "start_page": 77,
+          "end_page": 78
+        },
+        {
+          "title": "2.3.3 Gram 行列式",
+          "start_page": 79,
+          "end_page": 81
+        },
+        {
+          "title": "2.4 外积和混合积",
+          "start_page": 82,
+          "end_page": 101
+        },
+        {
+          "title": "2.4.1 有向角度、有向面积",
+          "start_page": 82,
+          "end_page": 87
+        },
+        {
+          "title": "2.4.2 右手系、外积",
+          "start_page": 88,
+          "end_page": 91
+        },
+        {
+          "title": "2.4.3 有向体积、混合积",
+          "start_page": 92,
+          "end_page": 93
+        },
+        {
+          "title": "2.4.4 双重外积公式",
+          "start_page": 94,
+          "end_page": 95
+        },
+        {
+          "title": "2.4.5 外积和混合积的应用",
+          "start_page": 96,
+          "end_page": 101
+        },
+        {
+          "title": "2.5 平面的方程",
+          "start_page": 102,
+          "end_page": 109
+        },
+        {
+          "title": "2.5.1 平面的参数方程和普通方程",
+          "start_page": 102,
+          "end_page": 103
+        },
+        {
+          "title": "2.5.2 点和平面的相对位置",
+          "start_page": 104,
+          "end_page": 104
+        },
+        {
+          "title": "2.5.3 平面和平面之间的位置关系",
+          "start_page": 105,
+          "end_page": 109
+        },
+        {
+          "title": "2.6 直线的方程",
+          "start_page": 110,
+          "end_page": 120
+        },
+        {
+          "title": "2.6.1 直线的参数方程和普通方程",
+          "start_page": 110,
+          "end_page": 112
+        },
+        {
+          "title": "2.6.2 点和直线的相对位置",
+          "start_page": 113,
+          "end_page": 113
+        },
+        {
+          "title": "2.6.3 直线和平面的位置关系",
+          "start_page": 113,
+          "end_page": 114
+        },
+        {
+          "title": "2.6.4 直线和直线的位置关系",
+          "start_page": 115,
+          "end_page": 120
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "二次曲线和二次曲面",
+      "start_page": 121,
+      "end_page": 0,
+      "sections": [
+        {
+          "title": "3.1 圆锥曲线的方程",
+          "start_page": 122,
+          "end_page": 128
+        },
+        {
+          "title": "3.1.1 焦点、准线和离心率",
+          "start_page": 122,
+          "end_page": 122
+        },
+        {
+          "title": "3.1.2 圆锥曲线的分类",
+          "start_page": 123,
+          "end_page": 124
+        },
+        {
+          "title": "3.1.3 圆锥曲线的参数方程",
+          "start_page": 125,
+          "end_page": 128
+        },
+        {
+          "title": "3.2 二次曲线的分类",
+          "start_page": 129,
+          "end_page": 158
+        },
+        {
+          "title": "3.2.1 坐标变换",
+          "start_page": 130,
+          "end_page": 134
+        },
+        {
+          "title": "3.2.2 特征值",
+          "start_page": 135,
+          "end_page": 142
+        },
+        {
+          "title": "3.2.3 二次曲线方程的化简",
+          "start_page": 143,
+          "end_page": 148
+        },
+        {
+          "title": "3.2.4 不变量与半不变量",
+          "start_page": 149,
+          "end_page": 158
+        },
+        {
+          "title": "3.3 旋转曲面、柱面和锥面",
+          "start_page": 159,
+          "end_page": 175
+        },
+        {
+          "title": "3.3.1 球面和旋转曲面",
+          "start_page": 159,
+          "end_page": 167
+        },
+        {
+          "title": "3.3.2 圆柱面和柱面",
+          "start_page": 168,
+          "end_page": 170
+        },
+        {
+          "title": "3.3.3 圆锥面和锥面",
+          "start_page": 171,
+          "end_page": 175
+        },
+        {
+          "title": "3.4 二次曲面的分类",
+          "start_page": 176,
+          "end_page": 0
+        },
+        {
+          "title": "3.4.1 二次曲面方程的化简",
+          "start_page": 176,
+          "end_page": 180
+        },
+        {
+          "title": "3.4.2 双曲抛物面",
+          "start_page": 181,
+          "end_page": 182
+        },
+        {
+          "title": "3.4.3 直纹面",
+          "start_page": 183,
+          "end_page": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "chapters": [
+    {
+      "number": 2,
+      "title": "向量代数，平面和直线的方程",
+      "sections": [
+        {
+          "title": "2.1 长度和角度",
+          "file": "chapter-02/section-01.json"
+        },
+        {
+          "title": "2.1.1 Dedekind 分割与实数公理系统",
+          "file": "chapter-02/section-02.json"
+        },
+        {
+          "title": "2.1.2 Hilbert 的《几何基础》",
+          "file": "chapter-02/section-03.json"
+        },
+        {
+          "title": "2.1.3 活动线段及其长度",
+          "file": "chapter-02/section-04.json"
+        },
+        {
+          "title": "2.1.4 活动角及其角度",
+          "file": "chapter-02/section-05.json"
+        },
+        {
+          "title": "2.1.5 面积和体积",
+          "file": "chapter-02/section-06.json"
+        },
+        {
+          "title": "2.2 向量",
+          "file": "chapter-02/section-07.json"
+        },
+        {
+          "title": "2.2.1 有向线段，直线坐标系",
+          "file": "chapter-02/section-08.json"
+        },
+        {
+          "title": "2.2.2 固定向量和（活动）向量",
+          "file": "chapter-02/section-09.json"
+        },
+        {
+          "title": "2.2.3 向量的加法和数乘",
+          "file": "chapter-02/section-10.json"
+        },
+        {
+          "title": "2.2.4 基、仿射坐标系",
+          "file": "chapter-02/section-11.json"
+        },
+        {
+          "title": "2.2.5 重心坐标",
+          "file": "chapter-02/section-12.json"
+        },
+        {
+          "title": "2.3 内积",
+          "file": "chapter-02/section-13.json"
+        },
+        {
+          "title": "2.3.1 向量的长度和夹角",
+          "file": "chapter-02/section-14.json"
+        },
+        {
+          "title": "2.3.2 向量的内积",
+          "file": "chapter-02/section-15.json"
+        },
+        {
+          "title": "2.3.3 Gram 行列式",
+          "file": "chapter-02/section-16.json"
+        },
+        {
+          "title": "2.4 外积和混合积",
+          "file": "chapter-02/section-17.json"
+        },
+        {
+          "title": "2.4.1 有向角度、有向面积",
+          "file": "chapter-02/section-18.json"
+        },
+        {
+          "title": "2.4.2 右手系、外积",
+          "file": "chapter-02/section-19.json"
+        },
+        {
+          "title": "2.4.3 有向体积、混合积",
+          "file": "chapter-02/section-20.json"
+        },
+        {
+          "title": "2.4.4 双重外积公式",
+          "file": "chapter-02/section-21.json"
+        },
+        {
+          "title": "2.4.5 外积和混合积的应用",
+          "file": "chapter-02/section-22.json"
+        },
+        {
+          "title": "2.5 平面的方程",
+          "file": "chapter-02/section-23.json"
+        },
+        {
+          "title": "2.5.1 平面的参数方程和普通方程",
+          "file": "chapter-02/section-24.json"
+        },
+        {
+          "title": "2.5.2 点和平面的相对位置",
+          "file": "chapter-02/section-25.json"
+        },
+        {
+          "title": "2.5.3 平面和平面之间的位置关系",
+          "file": "chapter-02/section-26.json"
+        },
+        {
+          "title": "2.6 直线的方程",
+          "file": "chapter-02/section-27.json"
+        },
+        {
+          "title": "2.6.1 直线的参数方程和普通方程",
+          "file": "chapter-02/section-28.json"
+        },
+        {
+          "title": "2.6.2 点和直线的相对位置",
+          "file": "chapter-02/section-29.json"
+        },
+        {
+          "title": "2.6.3 直线和平面的位置关系",
+          "file": "chapter-02/section-30.json"
+        },
+        {
+          "title": "2.6.4 直线和直线的位置关系",
+          "file": "chapter-02/section-31.json"
+        }
+      ],
+      "summary": "chapter-02/summary.json"
+    },
+    {
+      "number": 3,
+      "title": "二次曲线和二次曲面",
+      "sections": [
+        {
+          "title": "3.1 圆锥曲线的方程",
+          "file": "chapter-03/section-01.json"
+        },
+        {
+          "title": "3.1.1 焦点、准线和离心率",
+          "file": "chapter-03/section-02.json"
+        },
+        {
+          "title": "3.1.2 圆锥曲线的分类",
+          "file": "chapter-03/section-03.json"
+        },
+        {
+          "title": "3.1.3 圆锥曲线的参数方程",
+          "file": "chapter-03/section-04.json"
+        },
+        {
+          "title": "3.2 二次曲线的分类",
+          "file": "chapter-03/section-05.json"
+        },
+        {
+          "title": "3.2.1 坐标变换",
+          "file": "chapter-03/section-06.json"
+        },
+        {
+          "title": "3.2.2 特征值",
+          "file": "chapter-03/section-07.json"
+        },
+        {
+          "title": "3.2.3 二次曲线方程的化简",
+          "file": "chapter-03/section-08.json"
+        },
+        {
+          "title": "3.2.4 不变量与半不变量",
+          "file": "chapter-03/section-09.json"
+        },
+        {
+          "title": "3.3 旋转曲面、柱面和锥面",
+          "file": "chapter-03/section-10.json"
+        },
+        {
+          "title": "3.3.1 球面和旋转曲面",
+          "file": "chapter-03/section-11.json"
+        },
+        {
+          "title": "3.3.2 圆柱面和柱面",
+          "file": "chapter-03/section-12.json"
+        },
+        {
+          "title": "3.3.3 圆锥面和锥面",
+          "file": "chapter-03/section-13.json"
+        },
+        {
+          "title": "3.4.1 二次曲面方程的化简",
+          "file": "chapter-03/section-15.json"
+        },
+        {
+          "title": "3.4.2 双曲抛物面",
+          "file": "chapter-03/section-16.json"
+        }
+      ],
+      "summary": "chapter-03/summary.json"
+    }
+  ],
+  "generated_by": "DeepSeek",
+  "source": "101教材 几何学"
+}

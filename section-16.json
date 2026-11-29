@@ -1,0 +1,43 @@
+{
+  "chapter": 2,
+  "section": "2.3.3 Gram 行列式",
+  "pages": [
+    79,
+    80,
+    81
+  ],
+  "concepts": [
+    {
+      "name": "Gram 行列式（两个向量）",
+      "definition": "对于向量 a, b，称 |G(a,b)| = det([[a·a, a·b], [b·a, b·b]]) 为向量组 a, b 的 Gram 行列式。",
+      "note": "教材扫描 中显示为 |G(a,b)| = a·a b·a a·b b·b 的行列式，按教材常用形式整理符号。"
+    },
+    {
+      "name": "Gram 行列式（三个向量）",
+      "definition": "对于空间中的向量组 a, b, c，它们的 Gram 行列式定义为 |G(a,b,c)| = det([[a·a, a·b, a·c], [b·a, b·b, b·c], [c·a, c·b, c·c]])。",
+      "note": "教材扫描 中矩阵元素排列按教材常用形式整理。"
+    }
+  ],
+  "theorems": [
+    {
+      "name": "Cauchy-Schwarz 不等式",
+      "condition": "对于任意向量 a, b。",
+      "conclusion": "a·b ≤ |a||b|，并且等号成立当且仅当 a 与 b 共线。",
+      "use": "用于证明 Gram 行列式的非负性等。",
+      "mistake": "注意等号成立条件为共线，而非仅同向。"
+    },
+    {
+      "name": "命题 2.61",
+      "condition": "对于空间中任意三个向量 a, b, c。",
+      "conclusion": "|G(a,b,c)| ≥ 0，并且等号成立当且仅当 a, b, c 共面。",
+      "use": "判断三向量共面性。",
+      "mistake": "等号成立条件为共面，包括共线情形。"
+    }
+  ],
+  "strategy": [
+    "利用内积定义和性质计算 Gram 行列式。",
+    "通过 Gram 行列式判断向量组的线性相关性（共线或共面）。",
+    "结合几何意义（如三角形面积）理解 Gram 行列式。"
+  ],
+  "exercises": []
+}
